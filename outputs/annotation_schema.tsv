@@ -1,0 +1,79 @@
+kind	name	shape	dtype
+group	calibration	[]	
+group	calibration/cam0	[]	
+dataset	calibration/cam0/D	[4]	float64
+dataset	calibration/cam0/K	[4]	float64
+dataset	calibration/cam0/T_c_b	[4, 4]	float64
+dataset	calibration/cam0/camera_model	[]	object
+dataset	calibration/cam0/distortion_model	[]	object
+group	calibration/cam01	[]	
+dataset	calibration/cam01/K	[4]	float64
+dataset	calibration/cam01/T_c0_b	[4, 4]	float64
+dataset	calibration/cam01/baseline	[]	float64
+group	calibration/cam1	[]	
+dataset	calibration/cam1/D	[4]	float64
+dataset	calibration/cam1/K	[4]	float64
+dataset	calibration/cam1/T_cn_cnm1	[4, 4]	float64
+dataset	calibration/cam1/camera_model	[]	object
+dataset	calibration/cam1/distortion_model	[]	object
+group	calibration/cam2	[]	
+dataset	calibration/cam2/D	[4]	float64
+dataset	calibration/cam2/K	[4]	float64
+dataset	calibration/cam2/T_cn_cnm1	[4, 4]	float64
+dataset	calibration/cam2/camera_model	[]	object
+dataset	calibration/cam2/distortion_model	[]	object
+group	calibration/cam3	[]	
+dataset	calibration/cam3/D	[4]	float64
+dataset	calibration/cam3/K	[4]	float64
+dataset	calibration/cam3/T_cn_cnm1	[4, 4]	float64
+dataset	calibration/cam3/camera_model	[]	object
+dataset	calibration/cam3/distortion_model	[]	object
+dataset	caption	[]	object
+group	depth	[]	
+dataset	depth/confidence	[5821, 256, 256]	uint8
+dataset	depth/depth	[5821, 256, 256]	float32
+dataset	depth/depth_max	[]	float64
+dataset	depth/depth_min	[]	float64
+dataset	depth/scale	[]	float64
+group	full_body_mocap	[]	
+dataset	full_body_mocap/Ts_world_cpf	[5821, 7]	float32
+dataset	full_body_mocap/Ts_world_root	[5821, 7]	float32
+dataset	full_body_mocap/betas	[5821, 16]	float32
+dataset	full_body_mocap/body_quats	[5821, 21, 4]	float32
+dataset	full_body_mocap/contacts	[5821, 21]	float32
+dataset	full_body_mocap/frame_nums	[5821]	int64
+dataset	full_body_mocap/keypoints	[5821, 52, 3]	float32
+dataset	full_body_mocap/left_hand_quats	[5821, 15, 4]	float32
+dataset	full_body_mocap/right_hand_quats	[5821, 15, 4]	float32
+group	hand_mocap	[]	
+dataset	hand_mocap/left_joints_3d	[5821, 21, 3]	float32
+dataset	hand_mocap/left_mano_hand_betas	[5821, 10]	float32
+dataset	hand_mocap/left_mano_hand_global_orient	[5821, 9]	float32
+dataset	hand_mocap/left_mano_hand_pose	[5821, 135]	float32
+dataset	hand_mocap/left_translation	[5821, 3]	float32
+dataset	hand_mocap/right_joints_3d	[5821, 21, 3]	float32
+dataset	hand_mocap/right_mano_hand_betas	[5821, 10]	float32
+dataset	hand_mocap/right_mano_hand_global_orient	[5821, 9]	float32
+dataset	hand_mocap/right_mano_hand_pose	[5821, 135]	float32
+dataset	hand_mocap/right_translation	[5821, 3]	float32
+group	imu	[]	
+dataset	imu/accel_xyz	[58066, 3]	float64
+dataset	imu/device_timestamp_ns	[58066]	float64
+dataset	imu/gyro_xyz	[58066, 3]	float64
+dataset	imu/keyframe_indices	[5821]	int64
+group	metadata	[]	
+dataset	metadata/body_height	[]	float64
+dataset	metadata/device_id	[]	object
+dataset	metadata/device_version	[]	object
+dataset	metadata/health_report	[]	object
+dataset	metadata/other	[]	object
+dataset	metadata/time_created	[]	object
+group	slam	[]	
+dataset	slam/frame_names	[5821]	|S18
+dataset	slam/point_cloud	[4089, 3]	float64
+dataset	slam/quat_wxyz	[5821, 4]	float64
+dataset	slam/trans_xyz	[5821, 3]	float64
+group	video	[]	
+dataset	video/device_timestamp	[5821]	|S14
+dataset	video/frame_number	[5821]	int64
+dataset	video/length_sec	[]	float64

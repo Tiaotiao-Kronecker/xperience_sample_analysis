@@ -1,0 +1,276 @@
+{
+  "root_groups": [
+    "calibration",
+    "caption",
+    "depth",
+    "full_body_mocap",
+    "hand_mocap",
+    "imu",
+    "metadata",
+    "slam",
+    "video"
+  ],
+  "frame_count": 5821,
+  "frame_range": [
+    0,
+    5820
+  ],
+  "video_length_sec": 291.05,
+  "effective_video_fps": 20.0,
+  "device_timestamps": [
+    "72857807732824",
+    "73148805584171"
+  ],
+  "imu_samples": 58066,
+  "effective_imu_hz": 199.505,
+  "caption": {
+    "main_task": "Making pour-over coffee",
+    "total_frames_config": 5822,
+    "total_tokens": 181010,
+    "segment_count": 18,
+    "subtasks": [
+      "Pick up and position kettle",
+      "Position kettle to pour",
+      "Move kettle",
+      "Prepare coffee equipment and scoop grounds",
+      "Transfer coffee grounds to dripper",
+      "Secure coffee container",
+      "Handle gooseneck kettle",
+      "Handle gooseneck kettle",
+      "Lift gooseneck kettle",
+      "Handle gooseneck kettle",
+      "Set down kettle and retrieve white bottle",
+      "Pour and close white bottle",
+      "Move bottle to coffee equipment",
+      "Prepare for pouring",
+      "Prepare for pouring",
+      "Pour coffee",
+      "Pour milk into coffee",
+      "Pour milk into coffee"
+    ],
+    "first_segment": {
+      "segment_id": 0,
+      "sub_task": "Pick up and position kettle"
+    },
+    "last_segment": {
+      "segment_id": 17,
+      "sub_task": "Pour milk into coffee"
+    }
+  },
+  "metadata": {
+    "body_height_m": 1.78,
+    "device_id": "7211577584",
+    "device_version": "v2",
+    "time_created": "2026-03-09T18:06:14.358989+00:00"
+  },
+  "health_report": {
+    "generated_at": "2026-03-09T15:38:37.288949+00:00",
+    "root": "/workspace/mnt/recordings/1850",
+    "raw_recording_duration_sec": 347.050000582,
+    "raw_recording_total_frames": 6943,
+    "cam_expected_fps": 20.0,
+    "imu_expected_hz": 200.0,
+    "file_integrity_complete": true
+  },
+  "depth": {
+    "shape": [
+      5821,
+      256,
+      256
+    ],
+    "confidence_shape": [
+      5821,
+      256,
+      256
+    ],
+    "depth_min": 0.164993,
+    "depth_max": 2.673321,
+    "depth_scale": 0.5,
+    "mid_frame_valid_depth_min": 0.163507,
+    "mid_frame_valid_depth_max": 2.367417
+  },
+  "slam": {
+    "trajectory_shape": [
+      5821,
+      3
+    ],
+    "point_cloud_shape": [
+      4089,
+      3
+    ],
+    "trajectory_min_xyz": [
+      -0.44118,
+      -0.112963,
+      -0.188044
+    ],
+    "trajectory_max_xyz": [
+      0.072948,
+      0.028876,
+      0.333993
+    ]
+  },
+  "full_body_mocap": {
+    "keypoints_shape": [
+      5821,
+      52,
+      3
+    ],
+    "body_quats_shape": [
+      5821,
+      21,
+      4
+    ],
+    "contacts_shape": [
+      5821,
+      21
+    ]
+  },
+  "hand_mocap": {
+    "left_joints_shape": [
+      5821,
+      21,
+      3
+    ],
+    "right_joints_shape": [
+      5821,
+      21,
+      3
+    ]
+  },
+  "dataset_dir": "/DATA/disk0/shared/datasets/xperience-10m-sample",
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size_bytes": 2668,
+      "size_gib": 0.0
+    },
+    {
+      "name": "README.md",
+      "size_bytes": 496,
+      "size_gib": 0.0
+    },
+    {
+      "name": "annotation.hdf5",
+      "size_bytes": 1931496028,
+      "size_gib": 1.799
+    },
+    {
+      "name": "fisheye_cam0.mp4",
+      "size_bytes": 89842251,
+      "size_gib": 0.084
+    },
+    {
+      "name": "fisheye_cam1.mp4",
+      "size_bytes": 127085978,
+      "size_gib": 0.118
+    },
+    {
+      "name": "fisheye_cam2.mp4",
+      "size_bytes": 113406041,
+      "size_gib": 0.106
+    },
+    {
+      "name": "fisheye_cam3.mp4",
+      "size_bytes": 95024162,
+      "size_gib": 0.088
+    },
+    {
+      "name": "stereo_left.mp4",
+      "size_bytes": 22674748,
+      "size_gib": 0.021
+    },
+    {
+      "name": "stereo_right.mp4",
+      "size_bytes": 25415328,
+      "size_gib": 0.024
+    },
+    {
+      "name": "visualization.rrd",
+      "size_bytes": 2702924036,
+      "size_gib": 2.517
+    },
+    {
+      "name": "visualization_all.rrd",
+      "size_bytes": 2687875109,
+      "size_gib": 2.503
+    }
+  ],
+  "videos": [
+    {
+      "name": "fisheye_cam0.mp4",
+      "size_bytes": 89842251,
+      "size_gib": 0.084,
+      "fps": 20.0,
+      "duration_sec": 291.08,
+      "codec": "h264",
+      "resolution": [
+        1280,
+        1088
+      ]
+    },
+    {
+      "name": "fisheye_cam1.mp4",
+      "size_bytes": 127085978,
+      "size_gib": 0.118,
+      "fps": 20.0,
+      "duration_sec": 291.08,
+      "codec": "h264",
+      "resolution": [
+        1280,
+        1088
+      ]
+    },
+    {
+      "name": "fisheye_cam2.mp4",
+      "size_bytes": 113406041,
+      "size_gib": 0.106,
+      "fps": 20.0,
+      "duration_sec": 291.08,
+      "codec": "h264",
+      "resolution": [
+        1280,
+        1088
+      ]
+    },
+    {
+      "name": "fisheye_cam3.mp4",
+      "size_bytes": 95024162,
+      "size_gib": 0.088,
+      "fps": 20.0,
+      "duration_sec": 291.08,
+      "codec": "h264",
+      "resolution": [
+        1280,
+        1088
+      ]
+    },
+    {
+      "name": "stereo_left.mp4",
+      "size_bytes": 22674748,
+      "size_gib": 0.021,
+      "fps": 20.0,
+      "duration_sec": 291.08,
+      "codec": "h264",
+      "resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "stereo_right.mp4",
+      "size_bytes": 25415328,
+      "size_gib": 0.024,
+      "fps": 20.0,
+      "duration_sec": 291.08,
+      "codec": "h264",
+      "resolution": [
+        512,
+        512
+      ]
+    }
+  ],
+  "dataset_size_gib": 7.26,
+  "schema_entry_count": 78,
+  "preview_frame_index": 2910,
+  "sample_vs_raw_frame_ratio": 0.8384
+}
